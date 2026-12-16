@@ -6,14 +6,14 @@
   "used": 2
  },
  "last_run": {
-  "at": "2026-12-16 02:33 UTC",
+  "at": "2026-12-16 14:03 UTC",
   "mode": "student",
-  "new": 1,
-  "passed": 13,
-  "scanned": 106,
-  "sent": 1,
+  "new": 0,
+  "passed": 6,
+  "scanned": 152,
+  "sent": 0,
   "sources": {
-   "alljobs": 104,
+   "alljobs": 130,
    "drushim": 0,
    "glassdoor": 0,
    "indeed": 0,
@@ -23,10 +23,10 @@
  },
  "mode": "student",
  "rot": {
-  "alljobs": 7130,
-  "glassdoor": 5704,
-  "indeed": 5704,
-  "linkedin": 14260
+  "alljobs": 7135,
+  "glassdoor": 5708,
+  "indeed": 5708,
+  "linkedin": 14270
  },
  "tg_offset": 542528370
 }
